@@ -1,0 +1,57 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.boshi {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 5%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+ img {
+  border-radius: 26px;
+ }
+
+.boshi > h3 {
+    color: #7000ff; /* Uzum brend rangi */
+    margin: 0;
+    cursor: pointer;
+}
+
+.qidirish {
+    flex-grow: 1;
+    margin: 0 40px;
+}
+
+.qidirish > input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #e2e2e2;
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+}
+
+.qidirish > input:focus {
+    border-color: #7000ff;
+}
+
+.oragan {
+    display: flex;
+    gap: 21px;
+}
+
+.yoni {
+    cursor: pointer;
+    font-size: 15px;
+    color: #333;
+    transition: 0.3s;
+}
+
+.yoni:hover {
+    color: #7000ff;
+}
